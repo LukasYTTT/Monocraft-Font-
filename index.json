@@ -1,0 +1,25 @@
+{
+    "spec": 1,
+    "name": "Minecraft",
+    "previewText": "Minecraft is a pixel-art bitmap typeface based on the font used in the Minecraft game UI, recreated as a TrueType font",
+    "main": {
+        "ABCGintoNord-ExtraBold": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-Bold.ttf",
+        "ggsans-Bold": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-Bold.ttf",
+        "ggsans-BoldItalic": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-BoldItalic.ttf",
+        "ggsans-ExtraBold": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-Bold.ttf",
+        "ggsans-ExtraBoldItalic": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-BoldItalic.ttf",
+        "ggsans-Medium": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft.ttf",
+        "ggsans-MediumItalic": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-Italic.ttf",
+        "ggsans-Normal": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft.ttf",
+        "ggsans-NormalItalic": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-Italic.ttf",
+        "ggsans-Semibold": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-Bold.ttf",
+        "ggsans-SemiboldItalic": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-BoldItalic.ttf",
+        "NotoSans-Bold": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-Bold.ttf",
+        "NotoSans-ExtraBold": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-Bold.ttf",
+        "NotoSans-Medium": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft.ttf",
+        "NotoSans-Normal": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft.ttf",
+        "NotoSans-NormalItalic": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-Italic.ttf",
+        "NotoSans-Semibold": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft-Bold.ttf",
+        "ggmono-Normal": "https://cdn.jsdelivr.net/gh/IdreesInc/Monocraft@main/dist/Monocraft-ttf/Monocraft.ttf"
+    }
+}
